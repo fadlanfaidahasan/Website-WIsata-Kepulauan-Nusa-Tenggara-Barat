@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Kepulauan NTB</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: #f7f7f7;
+            color: #333;
+        }
+
+        /* TOP INFO */
+        .topbar {
+            background: #002855;
+            color: #fff;
+            font-size: 14px;
+            padding: 8px 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .topbar span { margin-right: 20px; }
+
+        /* NAVBAR */
+        .navbar {
+            background: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .navbar h2 {
+            margin: 0;
+            color: #002855;
+        }
+
+        .nav-menu a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #002855;
+            font-weight: 600;
+        }
+
+        /* HERO HEADER (MODE BARU) */
+        .header-hero {
+            height: 380px;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/e/e3/Gunung_Rinjani_3.726mdpl.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .header-hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.45);
+        }
+
+        .header-hero h1 {
+            position: relative;
+            z-index: 2;
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.9);
+        }
+
+        /* CONTENT AREA */
+        .content {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            padding: 40px 60px;
+            gap: 30px;
+        }
+
+        /* LEFT CONTENT */
+        .toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .card-body h3 {
+            margin: 0;
+            font-size: 18px;
+            color: #002855;
+            font-weight: 700;
+        }
+
+        .card-body p {
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            height: max-content;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+            color: #002855;
+            font-weight: 700;
+        }
+
+        .sidebar input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar button {
+            width: 100%;
+            padding: 10px;
+            background: #002855;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #002244;
+            color: white;
+            padding: 50px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        footer h4 { margin-top: 0; }
+
+        footer p, footer a {
+            font-size: 14px;
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        footer a:hover { color: yellow; }
+
+        .copyright {
+            background: #00172e;
+            text-align: center;
+            padding: 12px;
+            color: #ccc;
+        }
+
+        @media(max-width: 900px) {
+            .content { grid-template-columns: 1fr; }
+            footer { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media(max-width: 600px) {
+            footer { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <div>
+            <span>📞 083892439023</span>
+            <span>📧 info@wisata-ntb.id</span>
+        </div>
+        <button style="background:#f7b800;padding:6px 12px;border:0;border-radius:4px;cursor:pointer;font-weight:bold;">
+            BOOK NOW
+        </button>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2>WISATA NTB</h2>
+        <div class="nav-menu">
+            <a href="#">Home</a>
+            <a href="#">Kategori</a>
+            <a href="#">Tentang</a>
+            <a href="#">Kontak</a>
+        </div>
+    </div>
+
+    <!-- HERO (SUDAH MODE BARU) -->
+    <div class="header-hero">
+        <h1>Wisata Kepulauan Nusa Tenggara Barat</h1>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+        <!-- LEFT CONTENT -->
+        <div>
+
+            <div class="toolbar">
+                <span>Menampilkan 1-6 dari 6 Wisata</span>
+            </div>
+
+            <div class="cards">
+
+                <!-- RINJANI -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Mount_Rinjani_from_Sembalun.jpg">
+                    <div class="card-body">
+                        <h3>Gunung Rinjani</h3>
+                        <p>Gunung berapi ikonik setinggi 3.726 m dengan danau Segara Anak dan pemandangan menakjubkan.</p>
+                    </div>
+                </div>
+
+                <!-- GILI TRAWANGAN -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Gili_Trawangan_Aerial_View.jpg">
+                    <div class="card-body">
+                        <h3>Gili Trawangan</h3>
+                        <p>Pulau wisata terkenal dengan pantai biru jernih, snorkeling, dan suasana tanpa kendaraan bermotor.</p>
+                    </div>
+                </div>
+
+                <!-- DESA SADE -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sade_Sasak_Village.jpg">
+                    <div class="card-body">
+                        <h3>Desa Sade</h3>
+                        <p>Desa adat Suku Sasak dengan rumah tradisional dan budaya tenun khas Lombok.</p>
+                    </div>
+                </div>
+
+                <!-- PULAU MOYO -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Moyo_Island.jpg">
+                    <div class="card-body">
+                        <h3>Pulau Moyo</h3>
+                        <p>Pulau eksklusif di Sumbawa dengan air terjun Mata Jitu dan laut biru jernih.</p>
+                    </div>
+                </div>
+
+                <!-- PANTAI PINK -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Pink_Beach_Lombok.jpg">
+                    <div class="card-body">
+                        <h3>Pantai Pink</h3>
+                        <p>Pantai unik berpasir merah muda yang hanya ada beberapa di dunia.</p>
+                    </div>
+                </div>
+
+                <!-- KOMODO -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Komodo_dragon_in_forest.jpg">
+                    <div class="card-body">
+                        <h3>Pulau Komodo</h3>
+                        <p>Habitat asli komodo dan panorama bukit savana yang sangat terkenal.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+            <h3>Cari Wisata</h3>
+            <input type="text" placeholder="Cari tempat wisata...">
+            <button>CARI</button>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div>
+            <h4>WISATA NTB</h4>
+            <p>Portal resmi referensi wisata lengkap di Kepulauan Nusa Tenggara Barat.</p>
+            <p>Hubungi Kami: <br>📞 083892439023</p>
+        </div>
+
+        <div>
+            <h4>Menu</h4>
+            <a href="#">Beranda</a><br>
+            <a href="#">Tempat Wisata</a><br>
+            <a href="#">Galeri</a><br>
+            <a href="#">Kontak</a>
+        </div>
+
+        <div>
+            <h4>Informasi</h4>
+            <p>📍 Lombok – Nusa Tenggara Barat</p>
+            <p>📧 info@wisata-ntb.id</p>
+        </div>
+
+        <div>
+            <h4>Newsletter</h4>
+            <input type="text" placeholder="Masukkan email Anda"
+                style="padding:10px;width:90%;border-radius:5px;border:none;margin-bottom:10px;">
+            <button style="padding:10px;background:#f7b800;border:none;border-radius:5px;font-weight:bold;">Daftar</button>
+        </div>
+    </footer>
+
+    <div class="copyright">
+        © 2025 Wisata NTB – Semua Hak Dilindungi
+    </div>
+
+</body>
+</html>
